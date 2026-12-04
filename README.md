@@ -562,13 +562,11 @@ body {
 ```
 
 ## OUTPUT:
-<img width="768" height="731" alt="Screenshot 2026-12-04 174033" src="https://github.com/user-attachments/assets/a60939c1-ba2b-46db-86da-93e31f37e2ee" />
+<img width="1278" height="892" alt="Screenshot 2026-12-04 210025" src="https://github.com/user-attachments/assets/fa9450d7-8c84-447c-8be2-33ca7042660a" />
 
-<img width="1190" height="606" alt="Screenshot 2026-12-04 174015" src="https://github.com/user-attachments/assets/1d2b0a24-155f-43dd-8de2-67eccbaafd0f" />
+<img width="1275" height="872" alt="Screenshot 2026-12-04 210035" src="https://github.com/user-attachments/assets/6228ce21-6bed-406f-8e99-8dab96909ad4" />
 
-<img width="1190" height="776" alt="Screenshot 2026-12-04 173739" src="https://github.com/user-attachments/assets/a635c17a-741a-45e6-bdab-b88a55cf1b46" />
-
-<img width="1668" height="737" alt="Screenshot 2026-12-04 173808" src="https://github.com/user-attachments/assets/fcfb9579-7fbe-43cd-bec1-591f5d7d0a49" />
+<img width="926" height="893" alt="Screenshot 2026-12-04 210105" src="https://github.com/user-attachments/assets/e9ece035-c00b-4b38-848d-4211047684b1" />
 
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
